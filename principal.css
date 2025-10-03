@@ -1,0 +1,51 @@
+body {
+    text-align: center;
+ font-family: sans-serif;
+ margin: 20px;
+ background-color:rgb(112, 84, 79);
+ 
+ 
+}
+ h2 {
+    color:rgb(143, 164, 190);
+    font-family: 'Segoe UI';
+
+
+}
+
+h1 {
+ color:#dbdddd;
+    font-family: 'Segoe UI';
+}
+
+p {
+     color:rgb(178, 203, 211);
+    font-family: 'Segoe UI';
+
+}
+
+td{
+     color:rgba(20, 23, 17, 0.982);
+    font-family: 'Segoe UI';
+}
+th{
+     color:rgb(0, 0, 0);
+    font-family:'Lucida Sans';
+}
+ table{
+    background-color: rgb(208, 211, 211);
+      margin: 0 auto; /* Centraliza horizontalmente */
+  border-collapse: collapse;
+  border: 1px solid #000;
+}
+
+th, td {
+  border: 3px solid #100a0a;
+  padding: 8px 12px;
+}
+
+ 
+
+
+
+ 
